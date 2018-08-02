@@ -1,29 +1,28 @@
 Features to look for: 
 
-1. Private vs Public courses:
+##### 1. Private vs Public courses:
 
-If the course is private, in the home screen the private text will be displayed on the bottom  right corner of the course card image
+If the course is private, the private text will be displayed on the bottom  right corner of the course card image  in the home screen
 ![Test](https://preview.ibb.co/k6gqBK/private_course_example.png)
 
+It can be toggled between private and public at https://react-course-manager.herokuapp.com/
 
 
 
+***
 
-
-
-
-Important note : 
+#### Important note : 
 
 Creating new course, is not in the scope of the requirement.  
 So please evaluvate based on the existing courses 
 
-https://react-course-manager.herokuapp.com
 Click the pencil icon in the  the course card to edit.
+https://react-course-manager.herokuapp.com/
+
 
 
 
 Why?
-
 A new course can be added  at 
 https://react-course-manager.herokuapp.com/
 But if the content will not be available until you add the course to this mean implemntation database. 

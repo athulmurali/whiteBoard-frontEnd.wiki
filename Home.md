@@ -27,9 +27,12 @@ A new course can be added  at
 https://react-course-manager.herokuapp.com/
 But if the content will not be available until you add the course to this mean implemntation database. 
 
-Each new course added, must be added to the mongo db
+Each new course added, must be added to the Mongo DB
 
 
+ - The functionality of admin screen has been put in the section screen itself. Login as admin, you will see the
+
+ - Auto logout on idle timeout has been implemented with ng-idle. As of now, the timer is set for 30 minutes. It is configurable in the const file.
 
 
 ## What could've been better 
